@@ -1,6 +1,12 @@
-&#x20;\<p align="center">   \<img src="[https://raw.githubusercontent.com/H1tss/Azero/main/Azero.Assets/azero-wordmark-white.png](https://raw.githubusercontent.com/H1tss/Azero/main/Azero.Assets/azero-wordmark-white.png)" alt="Azero" width="420"> \</p>
-
-\<p align="center">   \<strong>A premium Roblox experience. Free for everyone.\</strong> \</p>
+<table>
+  <tr>
+    <td align="center" bgcolor="#0d1117">
+      <img src="./Azero.Assets/azero-wordmark-white.png"
+           alt="Azero"
+           width="420">
+    </td>
+  </tr>
+</table>
 
 ---
 
