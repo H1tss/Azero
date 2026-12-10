@@ -1,17 +1,28 @@
-This is Azero, a Roblox script with many features, built with the polish of a premium product and released free for everyone.
+&#x20;\<p align="center">   \<img src="[https://raw.githubusercontent.com/H1tss/Azero/main/Azero.Assets/azero-wordmark-white.png](https://raw.githubusercontent.com/H1tss/Azero/main/Azero.Assets/azero-wordmark-white.png)" alt="Azero" width="420"> \</p>
 
-**Designed with care**
-- A refined interface in Light and Dark, with fluid, considered animations
-- A Windows-style boot screen, so it opens the way a real app does
-- Your settings, keybinds and saved animations are remembered between sessions
+\<p align="center">   \<strong>A premium Roblox experience. Free for everyone.\</strong> \</p>
 
-**Built to do more**
-- 400+ commands, with an in-game command bar, your own prefix and your own hotkey
-- A full reanimation suite: animation copier, body scale, limb stretching, ragdoll, recorder, presets and favorites
-- An emote browser and animation bundles: official and UGC packs, custom slots
-- A world editor: lighting, fog, bloom, blur, colour correction, atmosphere, clouds, water and one-click presets
-- A music player with a mini player
-- Auto-exec: choose commands to run on load and on every respawn
+---
 
-**Premium experience. Zero cost.**
-No key. No sign-up. No paywall. Run it and you're in.
+Azero is a feature-rich Roblox script, built with the polish of a premium product and released free for everyone.
+
+## Designed with care
+
+- A refined interface in Light and Dark themes, with fluid, carefully crafted animations.
+- A Windows-style boot screen, making every launch feel like opening a real application.
+- Your settings, keybinds, and saved animations are remembered between sessions.
+
+## Built to do more
+
+- **400+ commands** — An in-game command bar, customizable prefix, and configurable hotkey.
+- **Full reanimation suite** — Animation copier, body scaling, limb stretching, ragdoll, recorder, presets, and favorites.
+- **Emote browser** — Official and UGC animation bundles, with custom slots.
+- **World editor** — Lighting, fog, bloom, blur, color correction, atmosphere, clouds, water, and one-click presets.
+- **Music player** — Integrated music player with a convenient mini player.
+- **Auto-exec** — Choose commands to execute automatically on launch and every respawn.
+
+## Premium experience. Zero cost.
+
+No key. No sign-up. No paywall.
+
+**Run it and you're in.**
